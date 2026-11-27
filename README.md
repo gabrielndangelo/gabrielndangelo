@@ -39,10 +39,10 @@ Meu nome é Gabriel, tenho 21 anos e sou desenvolvedor full-stack em formação.
 ## 📂 Projetos
 
 ### Organizador Pessoal (Life Manager)
-Aplicação em Java para organizar tarefas e rotinas do dia a dia. Projeto usado para praticar lógica de programação, orientação a objetos e estruturação de código.
+Aplicação em Java para organizar tarefas e rotinas do dia a dia. Projeto usado para praticar lógica de programação, orientação a objetos, exceções e estruturação de código.
 
 ### Sistema Financeiro Bancário *(em breve)*
-Projeto em Java que simulará operações básicas de um sistema bancário, como cadastro de contas, depósitos, saques e consultas de saldo. Será uma oportunidade de aplicar validação de dados e regras de negócio.
+Projeto em Java que simulará operações de um sistema bancário, como cadastro de contas, depósitos, saques, consultas de saldo e variações de características entre as contas. Será uma oportunidade de aplicar validação de dados e regras de negócio.
 
 ## 📫 Contato
 
@@ -52,4 +52,4 @@ Projeto em Java que simulará operações básicas de um sistema bancário, como
 
 ---
 
-*Obrigado por visitar meu perfil! Sinta-se à vontade para explorar os projetos e entrar em contato.*
+*Obrigado por visitar o meu perfil! Sinta-se à vontade para explorar os projetos e entrar em contato. Será uma alegria te conhecer para compartilhar experiências! *
