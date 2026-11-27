@@ -1,4 +1,4 @@
-# Olá, eu sou o Gabriel 👋
+# Bem-vindo ao meu GitHub! 👋
 
 Meu nome é Gabriel, tenho 21 anos e sou desenvolvedor full-stack em formação. 
 
